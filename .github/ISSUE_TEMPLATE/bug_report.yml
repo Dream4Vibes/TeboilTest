@@ -1,0 +1,38 @@
+name: Ошибка в приложении
+description: Сообщить о проблеме в Teboil Test
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: "Не прикладывайте базу Data, ФИО и другие персональные данные сотрудников."
+  - type: input
+    id: version
+    attributes:
+      label: Версия Teboil Test
+      placeholder: "2.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги для воспроизведения
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемый результат
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло
+    validations:
+      required: true

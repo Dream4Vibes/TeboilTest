@@ -1,0 +1,8 @@
+# В репозитории хранятся документация и оформление. Сборки — в Releases.
+*.exe
+*.zip
+*.7z
+Data/
+SmokeTestData/
+node_modules/
+*.tmp
